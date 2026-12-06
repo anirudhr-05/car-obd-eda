@@ -23,7 +23,7 @@ Some of the signals: engine RPM, vehicle speed, throttle, engine load, coolant t
 - Python
 - Pandas, NumPy
 - Matplotlib, Seaborn
-- Jupyter Notebook
+- Google Collab
 
 ---
 

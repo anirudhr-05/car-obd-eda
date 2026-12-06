@@ -98,7 +98,7 @@ car-obd-eda/
 git clone https://github.com/anirudhr-05/car-obd-eda.git
 cd car-obd-eda
 pip install -r requirements.txt
-jupyter notebook notebooks/carOBD_cleaning_and_eda.ipynb
+Google Collab notebooks/carOBD_cleaning_and_eda.ipynb
 ```
 
 ---
